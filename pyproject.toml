@@ -1,0 +1,19 @@
+[project]
+name = "safronauts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "safronautsgh", email = "safronauts@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.maturin]
+module-name = "safronauts._core"
+python-packages = ["safronauts"]
+python-source = "src"
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
